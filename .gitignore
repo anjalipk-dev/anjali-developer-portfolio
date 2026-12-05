@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+**/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.local
+
+# Database dumps
+*.sql
+*.sqlite
+*.sqlite3
+
+# IDE files
+.idea/
+.vscode/
+
+racehub/backend/database/database.sqlite
