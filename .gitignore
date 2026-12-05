@@ -25,3 +25,6 @@ dist/
 .vscode/
 
 racehub/backend/database/database.sqlite
+
+**/AGENTS.md
+**/CLAUDE.md
