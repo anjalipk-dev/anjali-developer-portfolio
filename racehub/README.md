@@ -16,7 +16,17 @@ A full-stack web application for discovering running events, managing participan
 ## Local Setup                                
 
 ### Frontend                                
-`npm install && npm run dev`
+```bash
+npm install
+npm run dev
+```
 
 ### Backend                                   
-`cd backend && composer install && cp .env.example .env && php artisan key:generate && php artisan migrate && php artisan serve`
+```bash
+cd backend
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
+```
