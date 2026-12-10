@@ -799,13 +799,20 @@ a:focus-visible {
 /* PROFESSIONAL NAME */
 
 .hero-name {
-    font-size: 13px;
+    font-size: 20px;
     font-weight: 700;
-    letter-spacing: 1.5px;
-    color: var(--dark);
-    line-height: 1.8;
-    margin-bottom: 12px;
+    letter-spacing: 1.2px;
+    line-height: 1.45;
+    margin-bottom: 18px;
 }
+
+@media (max-width: 600px) {
+    .hero-name {
+        font-size: 16px;
+        letter-spacing: 0.5px;
+    }
+}
+
 
 @media (max-width: 650px) {
     .hero-name {
