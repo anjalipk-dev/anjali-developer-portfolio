@@ -803,7 +803,21 @@ a:focus-visible {
     font-weight: 700;
     letter-spacing: 1.2px;
     line-height: 1.45;
-    margin-bottom: 18px;
+    margin-bottom: 10px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-card .project-links {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 @media (max-width: 600px) {
